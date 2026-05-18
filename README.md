@@ -1,6 +1,21 @@
 # PolarFire_SoC_Tutorial
 A "Getting Started" Tutorial that steps you through usage of PolarFire SoC's HW &amp; SW design tools to create your first design!
 
+## Main Objective
+The main objective of this project is to learn the tool flow and how to use the tools required for PolarFire SoC System development.
+
+Software Requirements - As listed on page 6 of the PolarFire® SoC Getting Started Tutorial (in /Docs)
+This tutorial requires the following software installed on your computer:
+- Microchip Libero® SoC v2024.1
+  - https://www.microchip.com/en-us/products/fpgas-and-plds/fpga-and-soc-design-tools/fpga/libero-softwarelater-
+versions
+- Microchip SoftConsole® v2022.2
+  - https://www.microchip.com/en-us/products/fpgas-and-plds/fpga-and-soc-design-tools/socfpga/
+softconsole
+
+Note: Libero SoC requires a license. The free Libero SoC Silver license can be used for this tutorial. SoftConsole does not
+require a license.
+
 ## Design Description and Steps
 The first half of this tutorial will show how to configure the PolarFire SoC MSS, create a PolarFire SoC project in Libero SoC v2024.1, add a fabric peripheral and perform BFM simulation of the design.
 
