@@ -15,3 +15,6 @@ After completing this tutorial, you will know how to:
 - Run the application on the PolarFire Icicle kit using SoftConsole v2022.2.
 
 This Tutorial and all instructions are outlined in the document "PolarFire® SoC Getting Started Tutorial". You can find this document in the PolarFire_SoC_Tutorial/Docs section of this Github repository.
+
+## Purpose of this README
+Although all directions followed for this projec/tutorial can be found in the Tutorial document listed above, additional details not given can be found here. So, we will follow along with pointers and any back knowledge you may need.
