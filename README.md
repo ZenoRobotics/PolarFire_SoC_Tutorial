@@ -14,4 +14,4 @@ After completing this tutorial, you will know how to:
 - Program the PolarFire SoC FPGA in the PolarFire Icicle kit.
 - Run the application on the PolarFire Icicle kit using SoftConsole v2022.2.
 
-
+This Tutorial and all instructions are outlined in the document "PolarFire® SoC Getting Started Tutorial". You can find this document in the PolarFire_SoC_Tutorial/Docs section of this Github repository.
