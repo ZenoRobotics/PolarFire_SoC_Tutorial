@@ -6,3 +6,12 @@ The first half of this tutorial will show how to configure the PolarFire SoC MSS
 
 The second half of the tutorial will show how to download the PolarFire SoC bare metal examples from the Microchip GitHub site and run the application using SoftConsole® v2022.2.
 
+After completing this tutorial, you will know how to:
+- Configure the PolarFire SoC MSS with the stand-alone configurator.
+- Create a PolarFire SoC Libero SoC v2024.2 project and import the PolarFire SoC MSS component.
+- Complete the PolarFire SoC design.
+- Modify the BFM scripts to simulate the design.
+- Program the PolarFire SoC FPGA in the PolarFire Icicle kit.
+- Run the application on the PolarFire Icicle kit using SoftConsole v2022.2.
+
+
